@@ -1,0 +1,10 @@
+# Python venvs (bootstrap.sh creates these on first run)
+.venv/
+.venv-convert/
+# Converted / cached models
+.models/
+# Python caches
+__pycache__/
+*.pyc
+# macOS
+.DS_Store
