@@ -6,6 +6,14 @@
 
 本機音訊/影片 → 逐字稿，使用開源 Whisper 模型。第一次執行會自動建立 isolated venv 並下載依賴，模型按需從 Hugging Face 下載。無雲端 API、無需手動設定。
 
+## Demo
+
+![local-ai-scribe：錄音 → 逐字稿 → 標記待確認值 → 筆記](docs/demo.gif)
+
+*全程在裝置本機——開源 Whisper 轉錄，`analyze.py` 標出每個該核對的數字／日期／名稱，agent 再把不確定性帶進筆記。*
+
+---
+
 ## 已測試平台
 
 | 平台 | 內建模型（tiny … large-v3-turbo） | HF 自動轉檔（BELLE-2 等） | 狀態 |

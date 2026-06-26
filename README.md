@@ -6,6 +6,14 @@
 
 Local audio/video → text transcription powered by open-source Whisper models. Auto-installs everything it needs into an isolated venv on first run, then downloads models from Hugging Face on demand. No cloud APIs, no manual setup.
 
+## Demo
+
+![local-ai-scribe: recording -> transcript -> flagged values -> notes](docs/demo.gif)
+
+*Fully on-device — open-source Whisper transcribes, `analyze.py` flags every number / date / name worth checking, and the agent writes notes that carry the uncertainty forward.*
+
+---
+
 ## Tested platforms
 
 | Platform | Built-in models (tiny … large-v3-turbo) | HF auto-conversion (BELLE-2 etc.) | Status |
